@@ -31,6 +31,13 @@ A reforma não acontecerá de uma vez, mas seguirá um período de transição:
 *   **2027 a 2032:** Período de transição das alíquotas do IBS entre estados e municípios.
 *   **2033:** O novo sistema entra em vigor de forma integral.
 
+
+<img width="1405" height="687" alt="image" src="https://github.com/user-attachments/assets/1ca3e9d1-4164-4312-b1e4-9fbda0198b88" />
+
+
+
+
+
 **Impactos para os Negócios e a Sociedade**
 *   **Alíquota Elevada:** Estima-se que a alíquota de referência unificada do IVA brasileiro fique entre **26,5% e 28%**, o que a colocaria entre as maiores do mundo.
 *   **Setor de Serviços e Simples Nacional:** O setor de serviços pode sofrer um aumento de carga tributária, visto que o seu principal custo (folha de pagamento) não gera créditos. Já as empresas do Simples Nacional terão que analisar se vale a pena permanecer no regime simplificado ou recolher a CBS e o IBS por fora, para conseguirem repassar créditos integrais aos seus clientes.
